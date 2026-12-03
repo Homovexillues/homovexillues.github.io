@@ -6,8 +6,24 @@
     <description>个人知识库 Hugo 迁移演示</description>
     <generator>Hugo 0.170.1 &amp; FixIt v0.4.5</generator>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 07 Jul 2026 13:28:00 +0800</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 14:06:30 +0800</lastBuildDate>
     <atom:link href="http://localhost:1313/categories/%E5%B7%A5%E5%85%B7%E4%B8%8E%E7%8E%AF%E5%A2%83/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Windows端SSH踩坑记录</title>
+      <link>http://localhost:1313/%E5%B7%A5%E5%85%B7%E4%B8%8E%E7%8E%AF%E5%A2%83/%E7%BD%91%E7%BB%9C%E4%B8%8Essh/windows%E7%AB%AFssh%E8%B8%A9%E5%9D%91%E8%AE%B0%E5%BD%95/</link>
+      <pubDate>Thu, 03 Dec 2026 13:57:38 +0800</pubDate>
+      <guid>http://localhost:1313/%E5%B7%A5%E5%85%B7%E4%B8%8E%E7%8E%AF%E5%A2%83/%E7%BD%91%E7%BB%9C%E4%B8%8Essh/windows%E7%AB%AFssh%E8%B8%A9%E5%9D%91%E8%AE%B0%E5%BD%95/</guid>
+      <category domain="http://localhost:1313/categories/%E5%B7%A5%E5%85%B7%E4%B8%8E%E7%8E%AF%E5%A2%83/">工具与环境</category>
+      <description>&lt;p&gt;某一次在A设备上生成了公钥以试图在远程B设备的时候可以不用再每次都手动输入密码，但是在将私钥复制到远程设备上的&lt;code&gt;C:\User\xxx\.ssh\authorized_keys&lt;/code&gt;之后却发现并没有生效，研究了一下之后记录一下踩坑的经历。&lt;/p&gt;&#xA;&lt;p&gt;在Windows平台下使用&lt;code&gt;ssh-keygen&lt;/code&gt;命令生成私钥自不必提，问题在于远程设备的用户，如果此远程设备的用户是&lt;strong&gt;管理员用户&lt;/strong&gt;的话，SSH配置实际读取的地址是&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Tailscale配置及使用</title>
+      <link>http://localhost:1313/%E5%B7%A5%E5%85%B7%E4%B8%8E%E7%8E%AF%E5%A2%83/%E7%BD%91%E7%BB%9C%E4%B8%8Essh/tailscale%E9%85%8D%E7%BD%AE%E5%8F%8A%E4%BD%BF%E7%94%A8/</link>
+      <pubDate>Wed, 02 Dec 2026 16:51:14 +0800</pubDate>
+      <guid>http://localhost:1313/%E5%B7%A5%E5%85%B7%E4%B8%8E%E7%8E%AF%E5%A2%83/%E7%BD%91%E7%BB%9C%E4%B8%8Essh/tailscale%E9%85%8D%E7%BD%AE%E5%8F%8A%E4%BD%BF%E7%94%A8/</guid>
+      <category domain="http://localhost:1313/categories/%E5%B7%A5%E5%85%B7%E4%B8%8E%E7%8E%AF%E5%A2%83/">工具与环境</category>
+      <description>&lt;p&gt;&lt;a href=&#34;https://tailscale.com/download&#34; target=&#34;_blank&#34; rel=&#34;external nofollow noopener noreferrer&#34;&gt;下载地址&lt;/a&gt;&#xA;Windows端需要注意一点，这个配置需要打开,不然锁屏状态下Tailscale无法正常运行&#xA;&lt;img loading=&#34;lazy&#34; src=&#39;images/Tailscale配置及使用/20261202165618.png&#39; alt=&#34;images/Tailscale配置及使用/20261202165618.png&#34;&gt;&lt;/p&gt;&#xA;&lt;h3 class=&#34;heading-element&#34; id=&#34;给当前设备配置子网网关&#34;&gt;&lt;span&gt;给当前设备配置子网网关&lt;/span&gt;&#xA;  &lt;a href=&#34;#%e7%bb%99%e5%bd%93%e5%89%8d%e8%ae%be%e5%a4%87%e9%85%8d%e7%bd%ae%e5%ad%90%e7%bd%91%e7%bd%91%e5%85%b3&#34; class=&#34;heading-mark&#34;&gt;&#xA;    &lt;svg class=&#34;octicon octicon-link&#34; viewBox=&#34;0 0 16 16&#34; version=&#34;1.1&#34; width=&#34;16&#34; height=&#34;16&#34; aria-hidden=&#34;true&#34;&gt;&lt;path d=&#34;m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z&#34;&gt;&lt;/path&gt;&lt;/svg&gt;&#xA;  &lt;/a&gt;&#xA;&lt;/h3&gt;&lt;p&gt;首先需当前设备开启IPv4 IP转发&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Git相关问题</title>
       <link>http://localhost:1313/%E5%B7%A5%E5%85%B7%E4%B8%8E%E7%8E%AF%E5%A2%83/git/git%E7%9B%B8%E5%85%B3%E9%97%AE%E9%A2%98/</link>
